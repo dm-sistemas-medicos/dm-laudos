@@ -52,12 +52,12 @@
     "@types/node": "^26.6.6",
     "@types/react": "^19.3.0",
     "@types/react-dom": "^19.3.0",
-    "eslint": "^10.13.0",
+    "eslint": "^10.15.0",
     "eslint-config-next": "^16.4.6",
     "eslint-config-prettier": "^10.1.8",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "sass": "^1.107.0",
+    "sass": "^1.108.2",
     "typescript": "^7.0.2"
   },
   "engines": {

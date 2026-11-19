@@ -3035,7 +3035,7 @@ __metadata:
     "@types/node": "npm:^26.6.6"
     "@types/react": "npm:^19.3.0"
     "@types/react-dom": "npm:^19.3.0"
-    eslint: "npm:^10.13.0"
+    eslint: "npm:^10.15.0"
     eslint-config-next: "npm:^16.4.6"
     eslint-config-prettier: "npm:^10.1.8"
     jest: "npm:^30.5.2"
@@ -3043,7 +3043,7 @@ __metadata:
     next: "npm:^16.4.6"
     react: "npm:^19.3.1"
     react-dom: "npm:^19.3.1"
-    sass: "npm:^1.107.0"
+    sass: "npm:^1.108.2"
     typescript: "npm:^7.0.2"
   languageName: unknown
   linkType: soft
@@ -3528,7 +3528,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"eslint@npm:^10.13.0":
+"eslint@npm:^10.15.0":
   version: 10.15.0
   resolution: "eslint@npm:10.15.0"
   dependencies:
@@ -6124,7 +6124,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"sass@npm:^1.107.0":
+"sass@npm:^1.108.2":
   version: 1.108.2
   resolution: "sass@npm:1.108.2"
   dependencies:
